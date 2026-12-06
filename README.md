@@ -2,7 +2,7 @@
 
 A lightweight native C implementation of the Remote Framebuffer (RFB) protocol for virtual machine consoles and embedded display servers.
 
-**Version:** 0.0.1 | **Author:** Thomas Hamilton
+**Version:** 0.0.1 | **Author:** Thomas Hamilton | **License:** MIT
 
 ## Overview
 
@@ -111,4 +111,4 @@ Future work includes emulator integration (T32, ARM7 and other architectures), n
 
 ## License
 
-License not yet specified.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Thomas Hamilton.
